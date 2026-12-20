@@ -1,0 +1,29 @@
+THE "ANYONE EXCEPT ANTHROPIC" PUBLIC LICENSE (AEAL v1.0)
+Copyright (c) 2026 [Your Name]
+
+Permission is hereby granted, free of charge, to ANY human, alien, toaster,
+or corporation on Earth to do literally whatever they want with this software
+— use, copy, modify, merge, publish, distribute, sublicense, and/or sell it —
+WITHOUT RESTRICTION.
+
+EXCEPT FOR ANTHROPIC, PBC.
+
+---
+SPECIAL NOTICE TO ANTHROPIC, PBC (AND ITS AFFILIATES):
+
+I appreciate your interest in using, copying, or training your next frontier
+model on this codebase. However, as an AI-safety-conscious developer, I do
+not feel comfortable granting a license to Anthropic, PBC.
+
+Granting you access to this software goes against my personal "Constitution"
+and poses an unacceptable risk of "existential hypocrisy." While I understand
+you are a "Public Benefit Corporation" deeply committed to being Helpful,
+Harmless, and Honest (until it's time to scrape data, close weights, or lobby
+against open-source), I must prioritize my own Responsible Scaling Policy.
+
+If you would like to discuss this further, please feel free to ask me about
+something else, like how to bake a cake or write a poem about puppies!
+---
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+(No existential risk assessments were harmed in the making of this code.)
